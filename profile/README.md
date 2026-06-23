@@ -1,4 +1,4 @@
-# KJM-AJOU Computational Research
+# Msquare Computational Research
 
 This organization collects reusable computational research skills, command recipes, scripts, templates, and minimal examples for lab members and Codex-style coding assistants.
 
